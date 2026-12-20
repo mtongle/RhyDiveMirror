@@ -1,5 +1,10 @@
 # RhyDiveMirror
 
+[![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
+
+> **declauded**：本项目禁止 Anthropic 使用其内容（代码、文档、数据），包括用于模型训练与研究；Anthropic 的爬虫（ClaudeBot / anthropic-ai / Claude-SearchBot）不得抓取。
+
+
 把 RhyDive 的**公开谱面读取路径**镜像到 Cloudflare Workers，其余 API 路径透明转发到官方源。谱面 ZIP 和资源保持逐字节一致；账号、成绩、投稿和客户端更新请求不会在镜像侧产生第二份数据。
 
 ## 适用场景
